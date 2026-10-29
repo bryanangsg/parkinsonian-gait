@@ -5,7 +5,7 @@ This project analyses vertical ground reaction force (VGRF) gait recordings to (
 ### 1. Prepare the required files
 You will need:
 - main-code.ipynb — the main project notebook.
-- The original Parkinsonian gait dataset's .txt recording files, whose names begin with Ga, Ju or Si, stored in a folder labelled data.
+- The original Parkinsonian gait dataset .txt recording files, whose names begin with Ga, Ju or Si, stored in a folder labelled data.
 - subject_metadata.xls — the participant metadata workbook, containing a worksheet named Sheet1.
 Important: The notebook does not download the dataset automatically. Ensure you have the raw dataset files before running it.
 ### 2. Set up Google Drive folders
@@ -14,7 +14,7 @@ All raw .txt recordings should be directly inside data/, not in additional subfo
 ### 3. Open the notebook in Google Colab
 1. Go to https://colab.research.google.com/.
 2. Select File → Upload notebook.
-3. Upload main-code(6).ipynb.
+3. Upload main-code.ipynb.
 4. Select a Python runtime using Runtime → Change runtime type. A CPU runtime is sufficient.
 ### 4. Install dependencies (if needed)
 The notebook uses NumPy, pandas, Matplotlib, scikit-learn and statsmodels. In a new code cell at the top of the notebook, run:
@@ -46,7 +46,7 @@ Do not skip earlier cells: later sections depend on variables, datasets and fitt
 5. Engineers gait features and evaluates Parkinson's disease classification models.
 6. Evaluates disease-severity regression (UPDRS and UPDRSM) and Hoehn–Yahr classification models.
 7. Displays evaluation metrics, model comparisons, figures and final findings.
-Expected Results
+## Expected Results
 The notebook displays its results directly in Colab, including dataset summaries, feature analysis, classification performance (such as balanced accuracy and ROC-AUC), regression performance (such as MAE and R²), and Hoehn–Yahr classification performance (accuracy and macro F1). No separate command-line application or output file is required by the supplied notebook.
 ## Troubleshooting
 - FileNotFoundError: Check that the ParkinsonGait/data directory and subject_metadata.xls are present in the mounted Drive at the exact paths above.
