@@ -10,7 +10,8 @@ You will need:
 
 **Dataset download**: The required dataset files are available in the following Google Drive folder: https://drive.google.com/drive/folders/11zxKOSrmtCnpJw3upG-9v-9BSxhYVy5O
 
-Download the dataset files from this link before proceeding to Step 2.
+Download the dataset files from the link before proceeding to Step 2.
+
 **Important**: The notebook does not download the dataset automatically. Ensure you have the raw dataset files before running it.
 
 ### 2. Set up Google Drive folders
