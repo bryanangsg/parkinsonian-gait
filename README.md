@@ -7,10 +7,12 @@ You will need:
 - main-code.ipynb — the main project notebook.
 - The original Parkinsonian gait dataset .txt recording files, whose names begin with Ga, Ju or Si, stored in a folder labelled data.
 - subject_metadata.xls — the participant metadata workbook, containing a worksheet named Sheet1.
-Dataset download: The required dataset files are available in the following Google Drive folder: https://drive.google.com/drive/folders/11zxKOSrmtCnpJw3upG-9v-9BSxhYVy5O
+
+**Dataset download**: The required dataset files are available in the following Google Drive folder: https://drive.google.com/drive/folders/11zxKOSrmtCnpJw3upG-9v-9BSxhYVy5O
 
 Download the dataset files from this link before proceeding to Step 2.
-Important: The notebook does not download the dataset automatically. Ensure you have the raw dataset files before running it.
+**Important**: The notebook does not download the dataset automatically. Ensure you have the raw dataset files before running it.
+
 ### 2. Set up Google Drive folders
 In My Drive, there should be a main folder labelled ParkinsonGait, containing a folder labelled data that holds all the .txt files, and an excel file titled subject_metadata.xls.
 All raw .txt recordings should be directly inside data/, not in additional subfolders. Keep the original recording filenames because the notebook extracts participant identifiers and walk numbers from them.
