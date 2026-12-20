@@ -52,10 +52,7 @@ The notebook expects these exact paths:
 
 ```python
 data = '/content/drive/MyDrive/ParkinsonGait/data'
-metadata = pd.read_excel(
-    '/content/drive/MyDrive/ParkinsonGait/subject_metadata.xls',
-    sheet_name='Sheet1'
-)
+metadata = pd.read_excel('/content/drive/MyDrive/ParkinsonGait/subject_metadata.xls', sheet_name='Sheet1')
 ```
 
 If you used a different folder location or metadata filename, update the paths in the Data Loading and Initial Inspection section before executing the full notebook.
