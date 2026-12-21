@@ -1,4 +1,4 @@
-# Parkinsonian Gait
+# Parkinson's Disease Classification & Disease Prediction
 
 ## Project Overview
 This project analyses vertical ground reaction force (VGRF) gait recordings to (1) classify Parkinson's disease patients versus healthy controls and (2) predict disease severity using UPDRS, UPDRSM and Hoehn–Yahr scores. The analysis, feature engineering, model training and evaluation are contained in the Jupyter notebook `main-code.ipynb`.
